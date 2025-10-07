@@ -1,0 +1,2 @@
+ma.testingworkshop._5iir1stp.dao.DaoImpl
+ma.testingworkshop._5iir1stp.metier.MetierImpl
